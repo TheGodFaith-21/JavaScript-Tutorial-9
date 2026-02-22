@@ -40,7 +40,7 @@ while(x[i]){
 */
 
 // BREAK KEYWORD \\
-
+/*
 let x = ["jam","jem","jim","jom","jum"];
 let i = 0;
 /*
@@ -53,7 +53,7 @@ while(x[i]){
     }  
 }
 */
-
+/*
 let search = "jum";
 while(x[i]){
     if(x[i] === search){
@@ -62,3 +62,13 @@ while(x[i]){
     }
     i++; 
 }
+*/
+
+// DO - WHILE LOOP \\
+
+let i = 0;
+
+do{
+    console.log("Hello");
+    i++;
+}while(i < 5);
