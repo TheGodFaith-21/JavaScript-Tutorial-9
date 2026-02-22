@@ -20,11 +20,19 @@ while(i < 5){
 */
 
 // ITERATE ARRAY \\
-
+/*
 let x = ["John","James","Jannine","Janet"];
 let i = 0;
 
 while(x[i]){
-    console.log(x[3]);
+    console.log(x[i]);
     i++;
+}
+*/
+let x = ["John","James","Jannine","Janet"];
+let i = x.length-1;
+
+while(x[i]){
+    console.log(x[i]);
+    i--;
 }
