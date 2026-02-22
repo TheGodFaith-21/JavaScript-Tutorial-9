@@ -65,10 +65,23 @@ while(x[i]){
 */
 
 // DO - WHILE LOOP \\
-
+/*
 let i = 0;
 
 do{
     console.log("Hello");
     i++;
 }while(i < 5);
+*/
+
+// TUTORIAL CHALLENGE \\
+
+let num = [1,2,3,4,5];
+let sum = 0;
+let x = 0;
+
+while(num[x]){
+    sum += num[x];
+    x++;
+}
+console.log(sum);
