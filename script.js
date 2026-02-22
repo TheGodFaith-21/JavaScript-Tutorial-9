@@ -43,13 +43,22 @@ while(x[i]){
 
 let x = ["jam","jem","jim","jom","jum"];
 let i = 0;
-
+/*
 while(x[i]){
     console.log(x[i]);
     i++;
 
     if(i === 3){
         break;
+    }  
+}
+*/
+
+let search = "jum";
+while(x[i]){
+    if(x[i] === search){
+    console.log(x[i]);
+    break;
     }
-    
+    i++; 
 }
