@@ -29,10 +29,27 @@ while(x[i]){
     i++;
 }
 */
+/*
 let x = ["John","James","Jannine","Janet"];
 let i = x.length-1;
 
 while(x[i]){
     console.log(x[i]);
     i--;
+}
+*/
+
+// BREAK KEYWORD \\
+
+let x = ["jam","jem","jim","jom","jum"];
+let i = 0;
+
+while(x[i]){
+    console.log(x[i]);
+    i++;
+
+    if(i === 3){
+        break;
+    }
+    
 }
